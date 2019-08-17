@@ -1,7 +1,3 @@
 Welcome to the Strelloids wiki!
 
-### List of contents
-
-1. Modules
-	1. [Colored Lists](Modules-%7C-Colored-lists)
-		1. [Coloring Schemes](Modules%20-%20Colored%20lists%20-%20Coloring%20schemes)
+Look at the right for List of contents.
