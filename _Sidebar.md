@@ -1,3 +1,3 @@
 - Modules
-	- [Colored Lists](Modules:-Colored-lists)
+	- [Colored Lists](Modules-%7C-Colored-lists)
 		- [Coloring Schemes](Modules%20-%20Colored%20lists%20-%20Coloring%20schemes)
